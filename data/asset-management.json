@@ -1,0 +1,57 @@
+{
+  "adminAccounts": [
+    {
+      "id": "71feb4ab-a772-40ea-99c4-6ec9be9f2719",
+      "loginId": "admin",
+      "passwordHash": "7d15f808e3a241b5470e3a6929c911e9e0af219dd2a5cceed17f7e8e7ac6268bb376cf55055968ab217f077fe022f204fa61ab39c97dd0e783c1302daaefca79",
+      "passwordSalt": "0901727b5cf97debbf649bee2210ba71",
+      "createdAt": "2026-05-22T11:58:12.156Z",
+      "updatedAt": "2026-05-22T11:58:12.156Z"
+    }
+  ],
+  "managers": [
+    {
+      "id": "97d98833-02b1-4593-a9e2-bd2fa1e59d2d",
+      "name": "홍길동",
+      "department": "테스트",
+      "title": "테스트",
+      "isActive": true,
+      "createdAt": "2026-05-22T11:01:46.563Z",
+      "updatedAt": "2026-05-22T11:01:46.563Z"
+    }
+  ],
+  "assets": [
+    {
+      "id": "96303847-51e6-4bbd-8cdf-bc56f7df7fb4",
+      "serialNumber": "asdf",
+      "name": "asdf",
+      "category": "server",
+      "status": "active",
+      "location": "asdf",
+      "metadata": {},
+      "notes": null,
+      "disposedAt": null,
+      "disposeReason": null,
+      "primaryManagerId": "97d98833-02b1-4593-a9e2-bd2fa1e59d2d",
+      "secondaryManagerId": null,
+      "createdAt": "2026-05-22T11:01:56.415Z",
+      "updatedAt": "2026-05-22T11:01:56.415Z"
+    },
+    {
+      "id": "a4f67cae-7775-428e-9a01-be4b1bd9ebc0",
+      "serialNumber": "aaaa",
+      "name": "rrrr",
+      "category": "server",
+      "status": "active",
+      "location": "rrrr",
+      "metadata": {},
+      "notes": null,
+      "disposedAt": null,
+      "disposeReason": null,
+      "primaryManagerId": "97d98833-02b1-4593-a9e2-bd2fa1e59d2d",
+      "secondaryManagerId": null,
+      "createdAt": "2026-05-22T11:16:49.086Z",
+      "updatedAt": "2026-05-22T11:16:49.086Z"
+    }
+  ]
+}
